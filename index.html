@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platformer Improvement Kit</title>
+    <script src="./lib/phaser.js"></script>
+    <!-- Entity classes (must load before scenes that use them) -->
+    <script src="./src/Entities/Player.js"></script>
+    <script src="./src/Entities/Enemy.js"></script>
+    <!-- System classes (must load before scenes that use them) -->
+    <script src="./src/Systems/Particles.js"></script>
+    <script src="./src/Systems/HUD.js"></script>
+    <script src="./src/Systems/EndScreen.js"></script>
+    <!-- Scene classes -->
+    <script src="./src/Scenes/Load.js"></script>
+    <script src="./src/Scenes/Platformer.js"></script>
+    <!-- Game entry point (must load last) -->
+    <script src="./src/main.js"></script>
+</head>
+<body>
+    <div id="phaser-game"></div>
+    <span id="description"></span>
+</body>
+</html>
